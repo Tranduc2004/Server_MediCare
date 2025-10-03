@@ -66,6 +66,7 @@ app.use("*", (req, res) => {
 mongoose_1.default
     .connect(process.env.MONGO_URI)
     .then(() => __awaiter(void 0, void 0, void 0, function* () {
+    console.log("MONGODB_URI:", process.env.MONGODB_URI);
     console.log("Kết nối MongoDB thành công!");
     server.listen(PORT, () => {
         console.log(`Server đang chạy tại http://localhost:${PORT}`);

@@ -608,7 +608,6 @@ const getPaymentStatus = (req, res) => __awaiter(void 0, void 0, void 0, functio
                 }
             }
         }
-        console.debug(`getPaymentStatus: appointment=${appointmentId} invoices=${invoices.length} payments=${payments.length}`);
         res.json({
             appointment,
             invoices,
